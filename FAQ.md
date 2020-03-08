@@ -2,6 +2,10 @@
 If a key starts/ends with `::` (eg. `::key::`), the corresponding symbol will be treated as raw HTML. **Note**: If a symbol ends with a HTML tag, the tag will still be active when the next character is pressed (ie. if the inserted symbol was `<b>some text</b>`, the next character one types will still be bold). This appears to be a property of the text editor that Anki uses.
 
 
+#### Q: Can I use this plugin when searching for cards?
+Yes, this plugin works in the card browser. However, please note that while inserting symbols into the search bar works most of the time, it is **not** guaranteed to work all the time (eg. with emojis and other complex symbols).
+
+
 #### Q: What are the rules for valid keys?
 Keys must:
 - Contain at least one non-whitespace character
